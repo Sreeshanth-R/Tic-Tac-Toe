@@ -1,8 +1,8 @@
-# 🎮 Tic Tac Toe
+ 🎮 Tic Tac Toe
 
 A simple and interactive Tic Tac Toe game built using **HTML, CSS, and JavaScript**.
 
-## 🚀 Features
+ 🚀 Features
 
 - 🎲 Two-player gameplay
 - 🏆 Winner detection
@@ -11,13 +11,13 @@ A simple and interactive Tic Tac Toe game built using **HTML, CSS, and JavaScrip
 - 🆕 New Game button
 - 📱 Responsive design
 
-## 🛠️ Technologies Used
+🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript (ES6)
 
-## 📂 Project Structure
+ 📂 Project Structure
 
 ```
 Tic-Tac-Toe/
@@ -27,7 +27,7 @@ Tic-Tac-Toe/
 │── README.md
 ```
 
-## ▶️ How to Run
+ ▶️ How to Run
 
 1. Clone the repository
 
@@ -39,11 +39,9 @@ git clone https://github.com/Sreeshanth-R/Tic-Tac-Toe.git
 
 3. Double-click `index.html` or open it with Live Server in VS Code.
 
-## 📸 Screenshot
 
-(Add a screenshot here later.)
 
-## 📌 Future Improvements
+  Future Improvements
 
 - 🤖 Single-player mode (AI)
 - 🔊 Sound effects
@@ -51,7 +49,7 @@ git clone https://github.com/Sreeshanth-R/Tic-Tac-Toe.git
 - 🏅 Scoreboard
 - 🎨 Better animations
 
-## 👨‍💻 Author
+ 👨‍💻 Author
 
 **Sreeshanth R**
 
